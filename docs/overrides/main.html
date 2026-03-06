@@ -25,3 +25,12 @@
     <meta name="author" content="Karim Shoair" />
     <meta name="theme-color" content="#673ab7" />
 {% endblock %}
+
+{% block scripts %}
+    {{ super() }}
+    <!-- Vercel Speed Insights -->
+    <script>
+        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+{% endblock %}
